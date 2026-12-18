@@ -92,20 +92,3 @@ Pour générer un PDF, consulter [`export_pdf.md`](export_pdf.md). Les chemins r
 ├── export_pdf.md                              # méthodes d'export PDF
 └── images/                                    # visuels choisis pour illustrer le projet
 ```
-
-## Visuels du projet
-
-Ajouter 2 à 3 images exportées du notebook dans `images/`, puis remplacer les chemins et textes alternatifs ci-dessous. Ne pas ajouter le fichier de données ni d'informations personnelles.
-
-![Répartition des clients et du chiffre d'affaires par persona](images/repartition_segments.png)
-
-![Projection des segments sur les deux premières composantes principales](images/clusters_pca.png)
-
-![Profils comparés des trois personas](images/profils_personas.png)
-
-## Contact
-
-- **Nom :** [Votre nom]
-- **GitHub :** [Votre profil GitHub]
-- **LinkedIn :** [Votre profil LinkedIn]
-- **E-mail :** [Votre adresse e-mail]
